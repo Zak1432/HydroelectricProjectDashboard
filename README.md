@@ -1,1 +1,1 @@
-# HydroelectricProjectDashboard
+# Hydroelectric Energy Project Dashboard
